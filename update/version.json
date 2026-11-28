@@ -1,14 +1,15 @@
 {
   "app_name": "Sheet Studio",
   "app_id": "sheet_studio_happy_midi",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "release_date": "2026-11-29",
   "download_url": "https://github.com/HAPPYprivate/HAPPYprivate/releases/download/AutoUpdate/Sheet_Studio.exe",
   "sha256": "",
   "file_size": 38662144,
-  "minimum_version": "0.0.0",
+  "minimum_version": "0.0.4",
   "mandatory": false,
   "release_notes": [
-    "Add [Happy Macro] integration to the project."
+    "🟢Add [Happy Macro] integration to the project.",
+    "⚠Fix the issue where small windows appear repeatedly."
   ]
 }
