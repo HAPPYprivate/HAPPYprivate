@@ -1,14 +1,14 @@
 {
   "app_name": "Sheet Studio",
   "app_id": "sheet_studio_happy_midi",
-  "version": "0.0.3",
-  "release_date": "2026-11-26",
+  "version": "0.0.4",
+  "release_date": "2026-11-29",
   "download_url": "https://github.com/HAPPYprivate/HAPPYprivate/releases/download/AutoUpdate/Sheet_Studio.exe",
   "sha256": "",
-  "file_size": 37749904,
+  "file_size": 38662144,
   "minimum_version": "0.0.0",
   "mandatory": false,
   "release_notes": [
-    "Update vocal visualizer."
+    "Add [Happy Macro] integration to the project."
   ]
 }
