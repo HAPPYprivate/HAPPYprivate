@@ -1,14 +1,15 @@
 {
   "app_name": "Sheet Studio",
   "app_id": "sheet_studio_happy_midi",
-  "version": "0.0.6",
-  "release_date": "2026-11-29",
+  "version": "0.0.7",
+  "release_date": "2026-12-4",
   "download_url": "https://github.com/HAPPYprivate/HAPPYprivate/releases/download/AutoUpdate/Sheet_Studio.exe",
   "sha256": "",
-  "file_size": 37756144,
+  "file_size": 37868144,
   "minimum_version": "0.0.4",
   "mandatory": false,
   "release_notes": [
-    "⚠ Fix blurry 4K-quality video"
+    "Update UI",
+    "New UI Custom system"
   ]
 }
