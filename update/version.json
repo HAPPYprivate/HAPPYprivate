@@ -1,15 +1,15 @@
 {
   "app_name": "Sheet Studio",
   "app_id": "sheet_studio_happy_midi",
-  "version": "0.0.7",
-  "release_date": "2026-12-4",
+  "version": "0.0.8",
+  "release_date": "2026-12-5",
   "download_url": "https://github.com/HAPPYprivate/HAPPYprivate/releases/download/AutoUpdate/Sheet_Studio.exe",
   "sha256": "",
   "file_size": 37868144,
   "minimum_version": "0.0.4",
   "mandatory": false,
   "release_notes": [
-    "Update UI",
-    "New UI Custom system"
+    "Update Notes Colors",
+    "Fix Volume 99% - 101% -> 100%"
   ]
 }
