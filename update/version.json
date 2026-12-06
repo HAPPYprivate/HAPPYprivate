@@ -1,15 +1,15 @@
 {
   "app_name": "Sheet Studio",
   "app_id": "sheet_studio_happy_midi",
-  "version": "0.0.9",
-  "release_date": "2026-12-5",
+  "version": "0.1.0",
+  "release_date": "2026-12-6",
   "download_url": "https://github.com/HAPPYprivate/HAPPYprivate/releases/download/AutoUpdate/Sheet_Studio.exe",
   "sha256": "",
-  "file_size": 38781952,
+  "file_size": 37904000,
   "minimum_version": "0.0.4",
   "mandatory": false,
   "release_notes": [
-    "Added a piano-style overlay at the bottom, with notes that rise upward (visible in the exported video).",
-    "Fixed an issue where the piano grid would automatically enable whenever the style was changed."
+    "Update logic UI",
+    "New auto fade color notes mode"
   ]
 }
