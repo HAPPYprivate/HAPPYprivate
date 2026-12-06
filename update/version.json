@@ -1,7 +1,7 @@
 {
   "app_name": "Sheet Studio",
   "app_id": "sheet_studio_happy_midi",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "release_date": "2026-12-6",
   "download_url": "https://github.com/HAPPYprivate/HAPPYprivate/releases/download/AutoUpdate/Sheet_Studio.exe",
   "sha256": "",
@@ -9,7 +9,6 @@
   "minimum_version": "0.0.4",
   "mandatory": false,
   "release_notes": [
-    "Update logic UI",
-    "New auto fade color notes mode"
+    "New loading UI"
   ]
 }
