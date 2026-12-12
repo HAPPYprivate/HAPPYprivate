@@ -13,7 +13,7 @@
     "+ Added a feature to trim notes based on a reference using AI.",
     "+ Added an option to change the AI ​​model in the (Help) tab.",
     "+ Added support for previewing FluidSynth renders.",
-    "+ Added button pause export video",
+    "+ Added button pause export video.",
     "⁕ Fixed an issue where the volume during FluidSynth export did not match the configured settings."
   ]
 }
