@@ -1,19 +1,14 @@
 {
   "app_name": "Sheet Studio",
   "app_id": "sheet_studio_happy_midi",
-  "version": "0.13",
+  "version": "0.14",
   "release_date": "2026-12-12",
   "download_url": "https://github.com/HAPPYprivate/HAPPYprivate/releases/download/AutoUpdate/Sheet_Studio.exe",
   "sha256": "",
-  "file_size": 40516000,
+  "file_size": 40581000,
   "minimum_version": "0.0.4",
   "mandatory": false,
   "release_notes": [
-    "+ Added a feature to align notes with a reference using AI.",
-    "+ Added a feature to trim notes based on a reference using AI.",
-    "+ Added an option to change the AI ​​model in the (Help) tab.",
-    "+ Added support for previewing FluidSynth renders.",
-    "+ Added button pause export video.",
-    "⁕ Fixed an issue where the volume during FluidSynth export did not match the configured settings."
+    "+ Improved text addition & overlay features in the Export Video tab"
   ]
 }
