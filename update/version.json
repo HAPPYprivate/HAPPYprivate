@@ -1,14 +1,17 @@
 {
   "app_name": "Sheet Studio",
   "app_id": "sheet_studio_happy_midi",
-  "version": "0.15",
-  "release_date": "2026-12-13",
+  "version": "0.16",
+  "release_date": "2026-12-16",
   "download_url": "https://github.com/HAPPYprivate/HAPPYprivate/releases/download/AutoUpdate/Sheet_Studio.exe",
   "sha256": "",
-  "file_size": 40583000,
+  "file_size": 40625000,
   "minimum_version": "0.0.4",
   "mandatory": false,
   "release_notes": [
-    "+ Upgrade UI Piano."
+    "Fixed FluidSynth sustain issues.",
+    "Added individual note settings for each track.",
+    "Prevented multiple Sheet Studio instances from running simultaneously.",
+    "The system's AI-driven modification features are more diverse and detailed."
   ]
 }
