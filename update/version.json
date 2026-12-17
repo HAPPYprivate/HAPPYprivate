@@ -10,6 +10,6 @@
   "mandatory": false,
   "release_notes": [
     "Fixed an issue where the AI ​​feature failed to isolate musical notes.",
-    "Added the ability to copy and paste MIDI from Explorer into Sheet Studio"
+    "Added the ability to copy and paste MIDI from Explorer into Sheet Studio."
   ]
 }
