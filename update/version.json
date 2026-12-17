@@ -1,17 +1,15 @@
 {
   "app_name": "Sheet Studio",
   "app_id": "sheet_studio_happy_midi",
-  "version": "0.16",
-  "release_date": "2026-12-16",
+  "version": "0.17",
+  "release_date": "2026-12-17",
   "download_url": "https://github.com/HAPPYprivate/HAPPYprivate/releases/download/AutoUpdate/Sheet_Studio.exe",
   "sha256": "",
-  "file_size": 40625000,
+  "file_size": 40633000,
   "minimum_version": "0.0.4",
   "mandatory": false,
   "release_notes": [
-    "Fixed FluidSynth sustain issues.",
-    "Added individual note settings for each track.",
-    "Prevented multiple Sheet Studio instances from running simultaneously.",
-    "The system's AI-driven modification features are more diverse and detailed."
+    "Fixed an issue where the AI ​​feature failed to isolate musical notes.",
+    "Added the ability to copy and paste MIDI from Explorer into Sheet Studio"
   ]
 }
