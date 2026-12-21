@@ -1,15 +1,14 @@
 {
   "app_name": "Sheet Studio",
   "app_id": "sheet_studio_happy_midi",
-  "version": "0.17",
-  "release_date": "2026-12-17",
+  "version": "0.18",
+  "release_date": "2026-12-21",
   "download_url": "https://github.com/HAPPYprivate/HAPPYprivate/releases/download/AutoUpdate/Sheet_Studio.exe",
   "sha256": "",
-  "file_size": 40633000,
+  "file_size": 40733000,
   "minimum_version": "0.0.4",
   "mandatory": false,
   "release_notes": [
-    "Fixed an issue where the AI ​​feature failed to isolate musical notes.",
-    "Added the ability to copy and paste MIDI from Explorer into Sheet Studio."
+    "Add a sound wave visualization feature for piano and video background audio."
   ]
 }
