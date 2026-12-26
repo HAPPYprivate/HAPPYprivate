@@ -1,14 +1,17 @@
 {
   "app_name": "Sheet Studio",
   "app_id": "sheet_studio_happy_midi",
-  "version": "0.22.0",
-  "release_date": "2026-12-23",
+  "version": "0.23.0",
+  "release_date": "2026-12-26",
   "download_url": "https://github.com/HAPPYprivate/HAPPYprivate/releases/download/AutoUpdate/Sheet_Studio.exe",
   "sha256": "",
-  "file_size": 4070700,
+  "file_size": 4089100,
   "minimum_version": "0.0.4",
   "mandatory": false,
   "release_notes": [
-    "Fix background video audio issues."
+    "Removed the piano playback feature.",
+    "Added a piano practice feature.",
+    "Added support for integrating AI APIs into the system.",
+    "Added a feature to set velocity using AI."
   ]
 }
