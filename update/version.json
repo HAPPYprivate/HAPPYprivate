@@ -6,7 +6,7 @@
   "download_url": "https://github.com/HAPPYprivate/HAPPYprivate/releases/download/AutoUpdate/Sheet_Studio.exe",
   "sha256": "",
   "file_size": 4089100,
-  "minimum_version": "0.0.4",
+  "minimum_version": "0.20.0",
   "mandatory": false,
   "release_notes": [
     "Removed the piano playback feature.",
