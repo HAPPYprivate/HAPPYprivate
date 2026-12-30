@@ -1,15 +1,15 @@
 {
   "app_name": "Sheet Studio",
   "app_id": "sheet_studio_happy_midi",
-  "version": "0.25.0",
-  "release_date": "2026-12-29",
+  "version": "0.26.0",
+  "release_date": "2026-12-30",
   "download_url": "https://github.com/HAPPYprivate/HAPPYprivate/releases/download/AutoUpdate/Sheet_Studio.exe",
   "sha256": "",
-  "file_size": 4089300,
+  "file_size": 4093900,
   "minimum_version": "0.20.0",
   "mandatory": false,
   "release_notes": [
-    "Fixed an issue where the keyboard style could not be changed while in automatic color-changing mode.",
-    "Added a feature to insert background audio into an image or colored background."
+    "New feature: replace the original audio of a video with MIDI sound.",
+    "New feature: add a collaborator logo to videos."
   ]
 }
