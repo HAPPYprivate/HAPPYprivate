@@ -1,15 +1,14 @@
 {
   "app_name": "Sheet Studio",
   "app_id": "sheet_studio_happy_midi",
-  "version": "0.26.0",
-  "release_date": "2026-12-30",
+  "version": "0.27.0",
+  "release_date": "2026-12-31",
   "download_url": "https://github.com/HAPPYprivate/HAPPYprivate/releases/download/AutoUpdate/Sheet_Studio.exe",
   "sha256": "",
-  "file_size": 4093900,
+  "file_size": 4101200,
   "minimum_version": "0.20.0",
   "mandatory": false,
   "release_notes": [
-    "New feature: replace the original audio of a video with MIDI sound.",
-    "New feature: add a collaborator logo to videos."
+    "Added a feature to print piano sheet music—either print directly or export as a file for printing."
   ]
 }
