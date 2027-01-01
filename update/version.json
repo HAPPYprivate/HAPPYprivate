@@ -1,14 +1,14 @@
 {
   "app_name": "Sheet Studio",
   "app_id": "sheet_studio_happy_midi",
-  "version": "0.27.0",
-  "release_date": "2026-12-31",
+  "version": "0.28.0",
+  "release_date": "2027-1-1",
   "download_url": "https://github.com/HAPPYprivate/HAPPYprivate/releases/download/AutoUpdate/Sheet_Studio.exe",
   "sha256": "",
-  "file_size": 4101200,
+  "file_size": 4101800,
   "minimum_version": "0.20.0",
   "mandatory": false,
   "release_notes": [
-    "Added a feature to print piano sheet music—either print directly or export as a file for printing."
+    "Added a feature to adjust the volume based on set time intervals."
   ]
 }
